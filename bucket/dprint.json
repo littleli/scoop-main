@@ -1,12 +1,12 @@
 {
     "homepage": "https://dprint.dev",
     "description": "Pluggable and configurable code formatting platform written in Rust.",
-    "version": "0.65.0",
+    "version": "0.66.0",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dprint/dprint/releases/download/0.65.0/dprint-x86_64-pc-windows-msvc.zip",
-            "hash": "83bc6c5df42d6001062a71ac475ceb5be119472af6afb3fce52ff13ed042db77"
+            "url": "https://github.com/dprint/dprint/releases/download/0.66.0/dprint-x86_64-pc-windows-msvc.zip",
+            "hash": "c81420613382e0a850600bd43a113b12c9f7981d7f4658049ea25a832be74e46"
         }
     },
     "bin": "dprint.exe",
