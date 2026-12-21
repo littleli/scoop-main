@@ -1,12 +1,12 @@
 {
-    "version": "0.21.12",
+    "version": "1.0.0",
     "description": "A portable devkit for CI/CD pipelines",
     "homepage": "https://dagger.io/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dagger/dagger/releases/download/v0.21.12/dagger_v0.21.12_windows_amd64.zip",
-            "hash": "0e5d8a8ad63f6a93ad7180e42a3483c03df5949ffad44b615c7245bb4b00ec52"
+            "url": "https://github.com/dagger/dagger/releases/download/v1.0.0/dagger_v1.0.0_windows_amd64.zip",
+            "hash": "1906713a0aa3ed8ed44ddbeeea086215a1912df0b7ca2a8fdf887c443109d0fe"
         }
     },
     "bin": "dagger.exe",
