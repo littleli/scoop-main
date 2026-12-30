@@ -1,16 +1,16 @@
 {
-    "version": "0.2.437",
+    "version": "0.2.438",
     "description": "Chainguard's command-line interface for managing container images, identity, and security configurations.",
     "homepage": "https://edu.chainguard.dev/chainguard/chainctl-usage/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://dl.enforce.dev/chainctl/0.2.437/chainctl_windows_x86_64.exe#/chainctl.exe",
-            "hash": "f484e521fd1017fe7ae0b2e6ef333a31a8cf8c7f7b19f079625e3c4d9bb865d4"
+            "url": "https://dl.enforce.dev/chainctl/0.2.438/chainctl_windows_x86_64.exe#/chainctl.exe",
+            "hash": "81eef46c28fd37df1d227bbd2ca06c947ee9d0c0d176eb57ca2462993ed7f53f"
         },
         "arm64": {
-            "url": "https://dl.enforce.dev/chainctl/0.2.437/chainctl_windows_arm64.exe#/chainctl.exe",
-            "hash": "0b4a4cecf416f9684288294fc0ab5ed49110035f31db9e52a978ba4ff26e6ab1"
+            "url": "https://dl.enforce.dev/chainctl/0.2.438/chainctl_windows_arm64.exe#/chainctl.exe",
+            "hash": "7e642e76011aece272148834f9bb9c9ee8c7076d876de3c09a20e2c431db4ed3"
         }
     },
     "bin": "chainctl.exe",
